@@ -100,6 +100,10 @@ This dashboard helps businesses to:
 - `Dataset` – Source dataset
 - `assert` - Images.
 
+## Explanation Video 
+
+https://drive.google.com/file/d/1fvYcyNy_24WzvBpvK6GAHxd9jcF-1ADo/view?usp=drive_link
+
 ## 🚀 How to Use This Project
 
 1. Download the `.pbix` file from this repository.
